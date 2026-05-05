@@ -21,7 +21,7 @@ The project gives a desktop-like experience where users can open different app-s
 - Portfolio sections like Resume, GitHub, Notes, Terminal, and Spotify-style window
 
 ## Live Demo
-
+https://mac-os-portfolio-puce-ten.vercel.app/
 
 ## How to Run Locally
 
